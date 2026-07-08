@@ -6,14 +6,17 @@
 <p align="center">
   <a href="https://aaronspindler.com">Website</a> • 
   <a href="https://www.linkedin.com/in/aaron-spindler/">LinkedIn</a> • 
-  <a href="https://x.com/aaron_spindler">X</a>
+  <a href="https://x.com/aaronspindler">X</a>
 </p>
 
 <br>
 
 ## About me
 
-> I'm a Senior Software Engineer with a lifelong passion for building technology that solves real problems. My journey began at 12 when I built my first website, and evolved through robotics championships, early bitcoin mining, and founding a startup. I've automated immigration processes for the Canadian government, streamlined logistics at a 3PL startup, and now I'm tackling healthcare's biggest challenges at Pearl Health. With over 10 years of professional experience, I bring a unique blend of technical depth and entrepreneurial thinking to every project.
+> Engineer with 12+ years of experience building scalable backend systems across healthcare, government, logistics, and startups. Currently working at Pearl Health on payments, financial operations, and client-facing healthcare applications.
+> I’m focused on Python, Django, PostgreSQL, backend architecture, AI-native development, LLM tooling, automation, and self-hosted infrastructure. I also build startup projects including PhotonFolio, RepoTopo, RoomScout, and ActionsUptime, and maintain my own personal cloud for experimentation, observability, and reliable service operations.
+
+> I like building practical technology that solves real problems.
 
 <br>
 
