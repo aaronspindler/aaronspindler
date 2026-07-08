@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "data": {
+    "posts": [
+      {
+        "title": "Career Timeline",
+        "url": "https://aaronspindler.com/b/personal/0010_Career_Timeline/"
+      },
+      {
+        "title": "Be Your Own First Customer",
+        "url": "https://aaronspindler.com/b/personal/0009_Be_Your_Own_First_Customer/"
+      }
+    ]
+  }
+}
