@@ -1,0 +1,63 @@
+name: Profile README CI
+
+on:
+  pull_request:
+    paths:
+      - README.md
+      - .github/fixtures/**
+      - .github/workflows/**
+      - scripts/update-readme-blog.sh
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - .github/fixtures/**
+      - .github/workflows/**
+      - scripts/update-readme-blog.sh
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Lint workflows
+        uses: rhysd/actionlint@v1
+
+      - name: Validate blog markers
+        run: |
+          set -euo pipefail
+
+          start_count=$(grep -c '^<!-- BLOG_START -->$' README.md || true)
+          end_count=$(grep -c '^<!-- BLOG_END -->$' README.md || true)
+
+          if [ "$start_count" -ne 1 ] || [ "$end_count" -ne 1 ]; then
+            echo "README.md must contain exactly one BLOG_START and one BLOG_END marker"
+            exit 1
+          fi
+
+          start_line=$(grep -n '^<!-- BLOG_START -->$' README.md | cut -d: -f1)
+          end_line=$(grep -n '^<!-- BLOG_END -->$' README.md | cut -d: -f1)
+
+          if [ "$start_line" -ge "$end_line" ]; then
+            echo "BLOG_START must appear before BLOG_END"
+            exit 1
+          fi
+
+      - name: Dry-run blog updater
+        run: |
+          set -euo pipefail
+
+          cp README.md /tmp/readme-before.md
+          README_PATH=/tmp/readme-before.md BLOG_POSTS_FILE=.github/fixtures/blog-posts.json bash scripts/update-readme-blog.sh
+          cp /tmp/readme-before.md /tmp/readme-after-first.md
+
+          README_PATH=/tmp/readme-before.md BLOG_POSTS_FILE=.github/fixtures/blog-posts.json bash scripts/update-readme-blog.sh
+          cmp /tmp/readme-before.md /tmp/readme-after-first.md

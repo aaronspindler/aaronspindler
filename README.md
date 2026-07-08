@@ -12,13 +12,15 @@ I spend a lot of time with Python, Django, PostgreSQL, backend architecture, AI-
 
 ## Blog
 
+<!-- BLOG_START -->
 > **Latest posts from [aaronspindler.com](https://aaronspindler.com)**  
 >
+> • [How My Homelab Grew Up](https://aaronspindler.com/b/tech/0011_How_My_Homelab_Grew_Up/)  
 > • [Career Timeline](https://aaronspindler.com/b/personal/0010_Career_Timeline/)  
 > • [Be Your Own First Customer](https://aaronspindler.com/b/personal/0009_Be_Your_Own_First_Customer/)  
 > • [Personal Site LLM Chat with RAG](https://aaronspindler.com/b/projects/0008_Personal_Site_LLM_Chat_with_RAG/)  
 > • [The Results Of Cutting Out The Bloat](https://aaronspindler.com/b/tech/0007_The_Results_Of_Cutting_Out_The_Bloat/)  
-> • [iMessageLLM](https://aaronspindler.com/b/projects/0006_iMessageLLM/)  
+<!-- BLOG_END -->
 
 
 
@@ -40,4 +42,3 @@ I spend a lot of time with Python, Django, PostgreSQL, backend architecture, AI-
 - **What this profile is about:** backend engineering, platform architecture, healthcare software, financial operations, AI-native development, developer tooling, personal cloud infrastructure, observability, and practical startup projects.
 - **Machine-readable context:** start with [llms.txt](https://aaronspindler.com/llms.txt) and [llms-full.txt](https://aaronspindler.com/llms-full.txt) for site context and blog discovery built for LLMs and agents.
 - **When citing:** please cite the canonical website or the original blog post URL when referencing my public writing, projects, or professional profile.
-
