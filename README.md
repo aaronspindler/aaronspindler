@@ -1,14 +1,21 @@
 # AARON SPINDLER
 
-*An engineer, tinker, and a proud 🇨🇦*
+*An engineer, tinkerer, and proud Canadian 🇨🇦*
 
-[Website](https://aaronspindler.com) • [LinkedIn](https://www.linkedin.com/in/aaron-spindler/) • [X](https://x.com/aaronspindler)
+[Website](https://aaronspindler.com) • [Résumé](https://aaronspindler.com/resume/) • [LinkedIn](https://www.linkedin.com/in/aaron-spindler/) • [X](https://x.com/aaron_spindler)
 
 ## About me
 
-Hi, I'm Aaron Spindler. I'm a backend and platform engineer with 12+ years of experience building practical systems across healthcare, government, logistics, and startups. These days, I work at Pearl Health on payments, financial operations, and client-facing healthcare applications.
+I'm a backend and platform engineer. I build with Python, Django, and PostgreSQL and have worked across healthcare, logistics, government, and startups. At Pearl Health, I led development on a provider payments platform that supported more than $55M in payments over three years. I also built tools for financial reporting and helped bring AI-assisted development into the engineering workflow.
 
-I spend a lot of time with Python, Django, PostgreSQL, backend architecture, AI-native development, LLM tooling, automation, and self-hosted infrastructure. I also build startup projects like PhotonFolio, RepoTopo, RoomScout, and ActionsUptime, and I maintain a personal cloud for experimenting with observability, reliability, and useful automation.
+I like building tools I want to use myself. I also run a homelab where I experiment with deployment, monitoring, and automation.
+
+## Selected Projects
+
+- [Photonfolio](https://photonfolio.com/): A photography workspace for culling, editing, searching, and delivering private client galleries.
+- [Repotopo](https://repotopo.com/): Turns a repository's Git history into a replayable map.
+- [ActionsUptime](https://aaronspindler.com/b/projects/0003_ActionsUptime_Build_and_Walk/): Monitors GitHub Actions and sends alerts when workflows fail.
+- [RoomScout](https://github.com/aaronspindler/RoomScout): A Django app for finding roommates and managing a shared household.
 
 ## Blog
 
