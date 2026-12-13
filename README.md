@@ -22,11 +22,11 @@ I like building tools I want to use myself. I also run a homelab where I experim
 <!-- BLOG_START -->
 > **Latest posts from [aaronspindler.com](https://aaronspindler.com)**  
 >
+> • [Giving Up The Keys To An Agent](https://aaronspindler.com/b/tech/0012_Giving_Up_The_Keys_To_An_Agent/)  
 > • [How My Homelab Grew Up](https://aaronspindler.com/b/tech/0011_How_My_Homelab_Grew_Up/)  
 > • [Career Timeline](https://aaronspindler.com/b/personal/0010_Career_Timeline/)  
 > • [Be Your Own First Customer](https://aaronspindler.com/b/personal/0009_Be_Your_Own_First_Customer/)  
 > • [Personal Site LLM Chat with RAG](https://aaronspindler.com/b/projects/0008_Personal_Site_LLM_Chat_with_RAG/)  
-> • [The Results Of Cutting Out The Bloat](https://aaronspindler.com/b/tech/0007_The_Results_Of_Cutting_Out_The_Bloat/)  
 <!-- BLOG_END -->
 
 
