@@ -10,8 +10,9 @@ I'm a backend and platform engineer. I build with Python, Django, and PostgreSQL
 
 I like building tools I want to use myself. I also run a homelab where I experiment with deployment, monitoring, and automation.
 
-## Selected Projects
+## Projects
 
+- [Pandect](https://github.com/aaronspindler/pandect) is an open-source investigation workspace for organizing evidence and tracing findings to their sources.
 - [Photonfolio](https://photonfolio.com/): A photography workspace for culling, editing, searching, and delivering private client galleries.
 - [Repotopo](https://repotopo.com/): Turns a repository's Git history into a replayable map.
 - [ActionsUptime](https://aaronspindler.com/b/projects/0003_ActionsUptime_Build_and_Walk/): Monitors GitHub Actions and sends alerts when workflows fail.
